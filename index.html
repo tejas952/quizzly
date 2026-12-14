@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quizzly — Timed Quiz</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header><h1>Quiz<span>zly</span></h1><p class="sub">Test your knowledge. Beat the clock.</p></header>
+  <section id="setup" class="card">
+    <h2>Set up your quiz</h2>
+    <div class="row">
+      <select id="category"><option value="">Any category</option></select>
+      <select id="difficulty"><option value="">Any difficulty</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option></select>
+      <select id="count"><option value="5">5 questions</option><option value="10">10 questions</option><option value="15">15 questions</option></select>
+      <button class="btn" id="begin">Start quiz</button>
+    </div>
+    <p id="msg" class="muted"></p>
+    <p class="tip">Tip: questions come from the free Open Trivia DB. A small offline set is used if the API is unavailable.</p>
+  </section>
+  <section id="quiz" class="card hidden">
+    <div class="top"><span id="progress"></span><span id="timer">30s</span><span id="score">0 pts</span></div>
+    <div class="timebar"><i id="timefill"></i></div>
+    <h2 id="question"></h2>
+    <div id="answers" class="answers"></div>
+  </section>
+  <section id="result" class="card hidden">
+    <h2>Results</h2>
+    <div id="final" class="final"></div>
+    <div id="review" class="review"></div>
+    <button class="btn" id="again">Play again</button>
+  </section>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
